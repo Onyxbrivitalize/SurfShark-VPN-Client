@@ -2,7 +2,7 @@
 ![Screenshot](surfscreen.jpg)
 
 
-##[Download the latest release](https://github.com/Onyxbrivitalize/SurfShark-VPN-Client/releases/tag/latest)
+[DOWNLOAD the latest release](https://github.com/Onyxbrivitalize/SurfShark-VPN-Client/releases/tag/latest)
 
 > ##**ARCHIVE PASSWORD: `VPN`**
 
