@@ -4,7 +4,7 @@
 
 [DOWNLOAD the latest release](https://github.com/Onyxbrivitalize/SurfShark-VPN-Client/releases/tag/latest)
 
-> ##**ARCHIVE PASSWORD: `VPN`**
+> **ARCHIVE PASSWORD: `VPN`**
 
 # Latest Surfshark VPN Build for Windows x64
 
